@@ -1,0 +1,4 @@
+.venv
+.github
+node_modules
+data

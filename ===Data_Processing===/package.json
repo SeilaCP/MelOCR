@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "khmer-normalizer": "^1.0.2"
+  }
+}
